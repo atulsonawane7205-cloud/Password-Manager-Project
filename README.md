@@ -13,6 +13,6 @@ A Python project that stores and manages passwords.
 - Tkinter
 
 ## Author
-Atul Rajendra Sonavane
-Sahil Kanhaiya Agashe
+Atul Rajendra Sonavane ,
+Sahil Kanhaiya Agashe ,
 Ayush Sahebrao Awale
